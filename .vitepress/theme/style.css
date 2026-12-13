@@ -26,9 +26,9 @@
     --size-hero: 9rem;
 
     /* Weight — extreme contrast only */
-    --w-thin:  400;
-    --w-mid:   600;
-    --w-black: 900;
+    --w-thin:  500;
+    --w-mid:   700;
+    --w-black: 1000;
 }
 
 /* ── Base ────────────────────────────────────────────────────── */
@@ -66,6 +66,15 @@ main p {
     line-height: 1.7;
     /* margin: 0 0 1em;      */
 }
+
+/* Markdown "> quote" — callout in posts */
+main blockquote {
+    margin: 1.5rem 0;
+    padding: 0.75rem 1rem;
+    border-left: 3px solid var(--fg);
+    font-family: var(--font-mono);
+}
+main blockquote p { margin: 0; }
 
 hr { border: none; border-top: 1px solid var(--border); }
 
